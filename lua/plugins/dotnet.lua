@@ -8,7 +8,7 @@
 return {
   {
     "GustavEikaas/easy-dotnet.nvim",
-    commit = "ddea46fa38a5c2c674cdca9cefd9f93e94024fb5",
+    -- commit = "ddea46fa38a5c2c674cdca9cefd9f93e94024fb5",
     ft = { "cs" },
     -- event = "VeryLazy", -- 推荐延迟加载
     dependencies = { "nvim-lua/plenary.nvim", 'nvim-telescope/telescope.nvim' },
